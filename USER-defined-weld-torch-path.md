@@ -12,7 +12,7 @@
 
 ![image](uploads/8241aaf8fac18b3fdfe2714b73961815/image.png)
 
-## Algorithm:
+## Algorithm for specifying path - time:
 
 1.  User sets weld torch velocity history of torch - **(ds/dt, t)**
 1.  User sets positional coordinates **x** for weld torch
@@ -24,3 +24,38 @@
 1.  Compute **S** at each coordinate by integrating **dS** 
 1.  For each **S** interpolate **t** using (s-t) profile
 1.  Map **t** at each positional coordinate, giving **n**-**t**, **V**-**t**, **x**-**t**
+
+
+## Algorithm for computing heat flux:
+
+![image](uploads/b0e4fcc5844b0e21a29f8e75b6d0fd17/image.png)
+
+Loop through time steps:
+Define Q field:
+1.  Extract global (X,Y,Z) coordinates of node inside mesh
+1.  
+
+
+## Coordinate transformations:
+Imagine a point P(x,y,z) defined in the Cartesian coordinate system. 
+
+P = [a1, a2, a3]{U}
+P = [a1, a2, a3][[1, 0, 0],[0, 1, 0],[0, 0, 1]]
+
+This point can be defined within the local (weld torch) coordinate system.
+
+P = [b1, b2, b3]{V}
+Note that {V} = {[tau vector]|[n vector]|,[txn vector]}
+
+tau vector -> is the direction vector computed from user defined weld torch positions
+n vector -> is the normal (orientation) vector that is user defined
+tau x n vector -> is computed from tau and n
+
+Thus, if you want to find the [b1, b2, b3] vector, which gives the transformation into the local coordinate axes, you simply equate the expressions for point P in both coordinate systems:
+
+P(x,y,z) = P(tau,n,tau x n)
+[a1, a2, a3]{U} = [b1, b2, b3]{V}
+
+[b1, b2, b3] = [a1, a2, a3]{U}{V}^-1
+
+We utilise this relationship in order to locate the position of any node relative to the position of the heat source at any instance. 
