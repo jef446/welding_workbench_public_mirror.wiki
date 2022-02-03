@@ -19,7 +19,8 @@ gui_torch_path_torch = [[ 0.00000000e+00,  4.00000000e+01,  1.59154943e+01],
        [-1.51365346e+01,  4.00000000e+01,  4.91815822e+00],
        [-9.35489284e+00,  4.00000000e+01,  1.28759054e+01]]
 
-# n vector giving the Orientation of torch associated to the above path. (example describes weld torch oriented perpendicular to Z-X plane)
+# n vector giving the Orientation of torch associated to the above path. 
+# (example describes weld torch oriented perpendicular to Z-X plane)
 gui_torch_pathNormals_torch=[0., 1., 0.],
        [0., 1., 0.],
        [0., 1., 0.],
