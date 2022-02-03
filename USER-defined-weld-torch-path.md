@@ -1,4 +1,6 @@
-# User defined weld torch:
+## General Setup:
+
+![image](uploads/1ae48ada8b0e2dcf305db0d3712f3b43/image.png)
 
 ## User inputs:
 1.  Spatial description of the path made by the weld torch
