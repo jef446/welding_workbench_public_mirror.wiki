@@ -33,6 +33,8 @@ gui_torch_pathNormals_torch=[0., 1., 0.],
        [0., 1., 0.],
        [0., 1., 0.],
        [0., 1., 0.]]
+
+# tau x n Vector is computed automatically
 ```
 
 2.  Velocity history of the weld torch
