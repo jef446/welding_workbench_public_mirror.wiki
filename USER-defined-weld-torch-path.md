@@ -1,6 +1,36 @@
 # User defined weld torch:
+
 ## User inputs:
 1.  Spatial description of the path made by the weld torch
+
+```
+# Initial direction of weld torch
+gui_torch_dir0=[[1.,0.,0.]]
+
+# XYZ Coordinates of torch path (example here describes a circle in Z-X plane @y=40)
+gui_torch_path_torch = [[ 0.00000000e+00,  4.00000000e+01,  1.59154943e+01],
+       [ 9.35489284e+00,  4.00000000e+01,  1.28759054e+01],
+       [ 1.51365346e+01,  4.00000000e+01,  4.91815822e+00],
+       [ 1.51365346e+01,  4.00000000e+01, -4.91815822e+00],
+       [ 9.35489284e+00,  4.00000000e+01, -1.28759054e+01],
+       [ 1.94908592e-15,  4.00000000e+01, -1.59154943e+01],
+       [-9.35489284e+00,  4.00000000e+01, -1.28759054e+01],
+       [-1.51365346e+01,  4.00000000e+01, -4.91815822e+00],
+       [-1.51365346e+01,  4.00000000e+01,  4.91815822e+00],
+       [-9.35489284e+00,  4.00000000e+01,  1.28759054e+01]]
+
+# n vector giving the Orientation of torch associated to the above path. (example describes weld torch oriented perpendicular to Z-X plane)
+gui_torch_pathNormals_torch=[0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.],
+       [0., 1., 0.]]
+```
 
 ![image](uploads/93f4eccaea6a9b7c0fb6eda2e2b776ab/image.png)
 
