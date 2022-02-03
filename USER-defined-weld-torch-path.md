@@ -56,6 +56,14 @@ gui_torch_dsdt=[[ 0.        ,  0.        ],
 
 ![image](uploads/8241aaf8fac18b3fdfe2714b73961815/image.png)
 
+```
+# On/off profile
+gui_torch_beam=[[ 0.        ,  0.        ],
+       [ 1.        ,  1.      ],
+       [65.14523952,  1.        ],
+       [66.        ,  0.        ]]
+```
+
 ## Algorithm for specifying path - time:
 
 1.  User sets weld torch velocity history of torch - **(ds/dt, t)**
