@@ -37,6 +37,16 @@ gui_torch_pathNormals_torch=[0., 1., 0.],
 
 2.  Velocity history of the weld torch
 
+```
+gui_torch_dsdt=[[ 0.        ,  0.        ],
+       [ 1.        ,  1.67      ],
+       [ 4.        ,  1.67      ],
+       [ 6.51      ,  1.67      ],
+       [65.13523952,  1.67      ],
+       [65.14523952,  0.        ],
+       [65.15523952,  0.        ],
+       [66.        ,  0.        ]]
+```
 ![image](uploads/cf4d6e9ebe6a3b66e58b8557b458af67/image.png)
 
 3.  On/off time history of the weld torch
