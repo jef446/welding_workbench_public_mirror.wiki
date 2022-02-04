@@ -5,7 +5,7 @@
 ## User inputs:
 1.  Spatial description of the path made by the weld torch
 
-![image](uploads/93f4eccaea6a9b7c0fb6eda2e2b776ab/image.png)
+![image](uploads/d0efd23f75071859c7a5b86289bd9c24/image.png)
 
 ```
 # Initial direction of weld torch
