@@ -95,23 +95,6 @@ Imagine a point P(x,y,z) defined in the Cartesian coordinate system. An observer
 
 ![image](uploads/742f94ed435bffcc095d025b3f55195d/image.png)
 
-P = [a1, a2, a3]{U}
-P = [a1, a2, a3][[1, 0, 0],[0, 1, 0],[0, 0, 1]]
+At any instance in time, if we know the position of the heat source in global coordinate system, and we know the orientation and direction of the heat source, we can use this to help us define the heat flux in the specimen.
 
-This point can be defined within the local (weld torch) coordinate system.
-
-P = [b1, b2, b3]{V}
-Note that {V} = {[tau vector]|[n vector]|,[txn vector]}
-
-tau vector -> is the direction vector computed from user defined weld torch positions
-n vector -> is the normal (orientation) vector that is user defined
-tau x n vector -> is computed from tau and n
-
-Thus, if you want to find the [b1, b2, b3] vector, which gives the transformation into the local coordinate axes, you simply equate the expressions for point P in both coordinate systems:
-
-P(x,y,z) = P(tau,n,tau x n)
-[a1, a2, a3]{U} = [b1, b2, b3]{V}
-
-[b1, b2, b3] = [a1, a2, a3]{U}{V}^-1
-
-We utilise this relationship in order to locate the position of any node relative to the position of the heat source at any instance. 
+So at each instance in time, we transform the nodal coordinates of the specimen mesh into the local coordinate system. Then, we compare the position relative to the heat source location in order to determine the geometric distribution of heat using the chosen heat source definition, e.g. Goldak
