@@ -91,7 +91,9 @@ Define Q field:
 
 
 ## Coordinate transformations:
-Imagine a point P(x,y,z) defined in the Cartesian coordinate system. 
+Imagine a point P(x,y,z) defined in the Cartesian coordinate system. An observer has defined an arbitrary orthogonal coordinate system (t,n,txn). The point P can be expressed in either coordinate system readily.
+
+![image](uploads/742f94ed435bffcc095d025b3f55195d/image.png)
 
 P = [a1, a2, a3]{U}
 P = [a1, a2, a3][[1, 0, 0],[0, 1, 0],[0, 0, 1]]
