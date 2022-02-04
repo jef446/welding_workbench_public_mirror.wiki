@@ -1,6 +1,6 @@
 ## General Setup:
 
-![image](uploads/5981475f0eb34823bb180f680c32d04f/image.png)
+![image](uploads/e19fa291c3c84fd8090f4a3d2923869c/image.png)
 
 ## User inputs:
 1.  Spatial description of the path made by the weld torch
