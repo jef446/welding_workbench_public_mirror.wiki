@@ -23,7 +23,7 @@ Further bugs will be identified from user feedback and testing.
 ## **Current development:**
 Anticipated features at the next release;
 
-1.  Architecture update and integration within the SINDRI Toolbox
+1.  Architecture update and integration within the [SINDRI Toolbox](https://gitlab.cs.man.ac.uk/mbgm6aab/sindritoolbox)
 1.  Toggle between steady state / non-linear analysis for multi-stage heat source calibration
 1.  Update to enable metallurgical computations for ferritic materials
 1.  Update to enable mechanical computations for residual stress fields
