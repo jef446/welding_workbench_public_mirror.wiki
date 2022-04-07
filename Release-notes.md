@@ -1,8 +1,29 @@
-**# Release v0.1:**
-Description of the initial release
+# **Release v0.1:**
 
-**# Bugfixes:**
-details of what has been fixed
+## ***Description of the initial release***
 
-**# Whats planned for the next release:**
-Anticipated features at the next release
+The purpose of this initial release is to act as a prototype or proof of concept for the Welding Workbench. It has the minimum features required in order to demonstrate the capabilities of the tool to facilitate the setup and running of weld residual stress computations. 
+
+At this release, the Welding Workbench can be used to perform a heat source calibration on a single pass linear weld. This includes supporting the user to set up:
+
+*  Compatible meshes 
+*  Inputting mandatory material data
+*  Setting up command files
+*  Launching a simulation
+*  Performing post-processing and error computations
+
+The Welding Workbench implements best practice for weld residual stress computation following guidance from relevant ISO standards, engineering procedures, and academic literature.
+
+## **Known Bugs:**
+1.  Thermocouple data cannot be read unless in a specific format
+1.  Runtime errors can occur if .sh scripts in src folder do not have executable permissions.
+
+Further bugs will be identified from user feedback and testing.
+
+## **Current development:**
+Anticipated features at the next release;
+
+1.  Architecture update and integration within the SINDRI Toolbox
+1.  Toggle between steady state / non-linear analysis for multi-stage heat source calibration
+1.  Update to enable metallurgical computations for ferritic materials
+1.  Update to enable mechanical computations for residual stress fields
