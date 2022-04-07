@@ -5,7 +5,7 @@ This page describes key features of the project, which is being developed as par
 ## So what is the welding workbench?
 A tool dedicated to weld residual stress modelling. Its purpose is to facilitate the setup, running, and interpretation of finite element based models used to predict residual stresses in welded components.
 
-The strategic aims of this tool are to:
+### The strategic aims of this tool are to:
 
 *  Enable and promote widespread use of welding simulation in industry
 *  Shorten the user training period
@@ -18,15 +18,19 @@ It is believed that these aims can be achieved by:
 *  Seprate engineering tasks from IT tasks
 *  Apply relevant automation to simplify the user experience
 
-The benefits that this will bring are anticipated to be:
+### The benefits that this will bring are anticipated to be:
 
 *  Standardising user practices (industry/academia)
 *  Enable better application of data across lengthscales
 *  Support deployment of welding simulation in industry
-*  Remove human erros
+*  Remove human errors
 *  Upskill the community
 
 ## How is the tool organised?
+
+The [source folder](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/tree/master) details the contents of the tool. There is a master branch and a development branch.
+
+The stable versions of the tool are released using tags on the master branch. The development branch tracks the evolution of bugs and features on the [Issues board](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/issues)
 
 ## How is the tool evolving?
 
