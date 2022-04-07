@@ -26,4 +26,8 @@ The benefits that this will bring are anticipated to be:
 *  Remove human erros
 *  Upskill the community
 
-![image](uploads/c62a2eba84980c9e2a1ed32219c8dc8f/image.png)
+## How is the tool organised?
+
+## How is the tool evolving?
+
+## How to get involved?
