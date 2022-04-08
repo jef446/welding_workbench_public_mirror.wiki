@@ -1,3 +1,6 @@
+
+# User defined weld torch path
+
 ## General Setup:
 
 ![image](uploads/e19fa291c3c84fd8090f4a3d2923869c/image.png)
