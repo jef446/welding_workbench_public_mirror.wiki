@@ -1,3 +1,12 @@
+# Software pre-requisites
+
+At the time of release, the main pre-requisites are:
+
+*  Salome-Meca 2019 - For model generation and FE solution
+*  Zenity - For basic setup and initialisation of tool
+*  Python3 - QT5, numpy, pandas, matplotlib (see []())
+
+
 
 # User defined weld torch path
 
