@@ -15,6 +15,7 @@ At this release, the Welding Workbench can be used to perform a heat source cali
 The Welding Workbench implements best practice for weld residual stress computation following guidance from relevant ISO standards, engineering procedures, and academic literature.
 
 ## **Known Bugs:**
+1.  Edge welded beam geometry has a dimension mislabeled in the GUI
 1.  Thermocouple data cannot be read unless in a specific format
 1.  Runtime errors can occur if .sh scripts in src folder do not have executable permissions.
 
