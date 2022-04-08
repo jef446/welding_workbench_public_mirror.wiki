@@ -21,8 +21,8 @@ The Welding Workbench implements best practice for weld residual stress computat
 
 Further bugs will be identified from user feedback and testing.
 
-## **Current development:**
-Anticipated features at the next release;
+## **Current developments:**
+***Anticipated features at the next release:***
 
 1.  Architecture update and integration within the [SINDRI Toolbox](https://gitlab.cs.man.ac.uk/mbgm6aab/sindritoolbox)
 1.  Toggle between steady state / non-linear analysis for multi-stage heat source calibration
