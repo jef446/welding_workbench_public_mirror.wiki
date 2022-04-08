@@ -30,7 +30,10 @@ It is believed that these aims can be achieved by:
 
 The [source folder](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/tree/master) details the contents of the tool. There is a master branch and a development branch.
 
-The stable versions of the tool are released using tags on the master branch. The development branch tracks the evolution of bugs and features on the [Issues board](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/issues)
+The stable versions of the tool are released under various tags on the master branch. The development branch tracks the evolution of bugs and features on the [Issues board](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/issues) - this is the most up to date but is not guaranteed to be stable
+
+## How to get started using the tool?
+There are instructions on pre-requsities, and step by step information to help you running your simulations on the [technical details page]()
 
 ## How is the tool evolving?
 There are new features being planned all the time. Please see the [release notes](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/wikis/Release-notes) for planned features as well as known bugs.
