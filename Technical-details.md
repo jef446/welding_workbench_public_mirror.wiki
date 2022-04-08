@@ -4,10 +4,14 @@ At the time of release, the main pre-requisites are:
 
 *  Salome-Meca 2019 - For model generation and FE solution
 *  Zenity - For basic setup and initialisation of tool
-*  Python3 - QT5, numpy, pandas, matplotlib (see []())
+*  Python3 - QT5, numpy, pandas, matplotlib (for pip install see [requirements.txt](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/blob/master/GUI/requirements.txt))
 
+# Supported Operating Systems
 
+*  Linux Ubuntu 20+
+*  Windows 10+ (Via Windows Subsytem for Linux only) 
 
+<!---
 # User defined weld torch path
 
 ## General Setup:
@@ -110,3 +114,5 @@ Imagine a point P(x,y,z) defined in the Cartesian coordinate system. An observer
 At any instance in time, if we know the position of the heat source in global coordinate system, and we know the orientation and direction of the heat source, we can use this to help us define the heat flux in the specimen.
 
 So at each instance in time, we transform the nodal coordinates of the specimen mesh into the local coordinate system. Then, we compare the position relative to the heat source location in order to determine the geometric distribution of heat using the chosen heat source definition, e.g. Goldak
+
+--->
