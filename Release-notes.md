@@ -1,3 +1,5 @@
+The current stable release on the master branch is tag v0.1.1
+
 # **Release v0.1.1:**
 
 This release features the following hot fixes made to v0.1:
