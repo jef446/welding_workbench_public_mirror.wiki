@@ -7,6 +7,12 @@ This release features the following hot fixes made to v0.1:
 *  Runtime error for simulations
 *  Output error from GUI
 
+## **Known Issues:**
+*  simulation fails to launch - permission errors
+This can be fixed by changing ownership of the source directory:
+
+`sudo chown -r $USER:USER user_file_path/weldingworkbench`
+
 # **Release v0.1:**
 
 ## ***Description of the initial release***
