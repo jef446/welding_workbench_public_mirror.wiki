@@ -4,12 +4,23 @@ At the time of release, the main pre-requisites are:
 
 *  Salome-Meca 2019 - For model generation and FE solution
 *  Zenity - For basic setup and initialisation of tool
-*  Python3 - QT5, numpy, pandas, matplotlib (for pip install see [requirements.txt](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/blob/master/GUI/requirements.txt))
+*  Python3.8.10 and above - QT5, numpy, pandas, matplotlib (for pip install see [requirements.txt](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/blob/master/GUI/requirements.txt))
 
 # Supported Operating Systems
 
 *  Linux Ubuntu 20+
 *  Windows 10+ (Via Windows Subsytem for Linux only) 
+
+# Getting started
+
+1.  Setup up your machine for python 3
+1.  Installing prereqs with python
+1.  updating repository (checking out tags)
+1.  running wb
+
+Please take a look at our brief tutorial [video]() on the Welding Workbench and its basic features.
+
+
 
 <!---
 # User defined weld torch path
