@@ -5,6 +5,8 @@ This page describes key features of the project, which is being developed as par
 ## So what is the welding workbench?
 A tool dedicated to weld residual stress modelling. Its purpose is to facilitate the setup, running, and interpretation of finite element based models used to predict residual stresses in welded components.
 
+Take a look at our video demonstration of the Welding Workbench: ![SINDRI_WeldingWB_tutorial](uploads/2371ff374ff8fab90365542f18ee5f5e/SINDRI_WeldingWB_tutorial.mp4) on the Welding 
+
 ### The strategic aims of this tool are to:
 
 *  Enable and promote widespread use of welding simulation in industry
