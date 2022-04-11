@@ -41,4 +41,4 @@ There are instructions on pre-requsities, and step by step information to help y
 There are new features being planned all the time. Please see the [release notes](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/wikis/Release-notes) for planned features as well as known bugs.
 
 ## How to get involved?
-Request access on GitLab. Contact [SINDRI partnership](https://www.sindri-partnership.ac.uk/)
+Request access to GitLab via SINDRI project manager.
