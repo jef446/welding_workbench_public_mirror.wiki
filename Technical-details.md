@@ -12,11 +12,43 @@ At the time of release, the main pre-requisites are:
 *  Windows 10+ (Via Windows Subsytem for Linux only) 
 
 # Getting started
+The following steps need to be taken to ensure that you can run the Welding Workbench properly:
+1.  Cloning the source repository
+1.  Setup up your local machine with Python 3
+1.  Installing Python library pre-requisites
+1.  Installing Salome-Meca 2019 
+1.  Running the Welding Workbench
 
-1.  Setup up your machine for python 3
-1.  Installing prereqs with python
-1.  updating repository (checking out tags)
-1.  running wb
+### Cloning the source directory
+Make sure you request permission for access to the GitLab repository. If you are not a member of the University of Manchester, you may need to request a guest account for the University of Manchestr GitLab system. Please contact the SINDRI partners for details.
+
+Be sure to keep up to date with the latest developments and pull the repository regularly.
+
+*  `git clone https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench.git`
+*  `git checkout v0.1.1`
+*  `git pull`
+
+### Installing Python
+You only need to do this once
+*  `sudo add-apt-repository ppa:deadsnakes/ppa`
+*  `sudo apt install python3.8`
+*  `/usr/bin/python3.8 -m pip install virtualenv`
+
+### Setting up Python packages
+You only need to do this once, but remember to activate your virtual environment everytime you run the Welding Workbench.
+*  `cd weldingworkbench/GUI`
+*  `/usr/bin/python3.8 -m virtualenv venv` 
+*  `source venv/bin/activate`
+*  `./venv/bin/python3 -m pip install -r requirements.txt`
+
+### Installing Salome-Meca 2019
+
+The Welding Workbench utilises the platform Salome-Meca 2019 in order to build meshes and run simulations. Instructions for how to install this are found [here](https://code-aster.org/IMG/pdf/sm2019_ubuntu18_install.pdf)
+
+### Running the Welding Workbench
+Remember to activate your virtual environment to ensure the correct python packages are used
+*  `cd weldingworkbench`
+*  `./runWeldingWB.sh &`
 
 Please take a look at our brief tutorial Workbench and its basic features: ![SINDRI_WeldingWB_tutorial](uploads/2371ff374ff8fab90365542f18ee5f5e/SINDRI_WeldingWB_tutorial.mp4) on the Welding 
 
