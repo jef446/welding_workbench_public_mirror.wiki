@@ -18,7 +18,7 @@ At the time of release, the main pre-requisites are:
 1.  updating repository (checking out tags)
 1.  running wb
 
-Please take a look at our brief tutorial ![SINDRI_WeldingWB_tutorial](uploads/2371ff374ff8fab90365542f18ee5f5e/SINDRI_WeldingWB_tutorial.mp4) on the Welding Workbench and its basic features.
+Please take a look at our brief tutorial Workbench and its basic features: ![SINDRI_WeldingWB_tutorial](uploads/2371ff374ff8fab90365542f18ee5f5e/SINDRI_WeldingWB_tutorial.mp4) on the Welding 
 
 
 <!---
