@@ -2,7 +2,7 @@
 
 At the time of release, the main pre-requisites are:
 
-*  Salome-Meca 2019 - For model generation and FE solution
+*  [Salome-Meca 2019](https://code-aster.org/IMG/pdf/sm2019_ubuntu18_install.pdf) - For model generation and FE solution
 *  Zenity - For basic setup and initialisation of tool
 *  Python3.8.10 and above - QT5, numpy, pandas, matplotlib (for pip install see [requirements.txt](https://gitlab.cs.man.ac.uk/mbgm6aab/weldingworkbench/blob/master/GUI/requirements.txt))
 
@@ -20,7 +20,7 @@ The following steps need to be taken to ensure that you can run the Welding Work
 1.  Running the Welding Workbench
 
 ### Cloning the source directory
-Make sure you request permission for access to the GitLab repository. If you are not a member of the University of Manchester, you may need to request a guest account for the University of Manchestr GitLab system. Please contact the SINDRI partners for details.
+Make sure you request permission for access to the GitLab repository. If you are not a member of the University of Manchester, you may need to request a guest account for the University of Manchestr GitLab system. Please contact the [SINDRI partnership](https://www.sindri-partnership.ac.uk/contact/) for details.
 
 Be sure to keep up to date with the latest developments and pull the repository regularly.
 
